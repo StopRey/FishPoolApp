@@ -12,8 +12,17 @@
   "dependencies": {
     "react": "19.1.1",
     "react-native": "0.82.1",
-    "@react-native/new-app-screen": "0.82.1",
-    "react-native-safe-area-context": "^5.5.2"
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "react-native-sqlite-storage": "^6.0.1",
+    "firebase": "^10.7.1",
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-svg": "^15.2.0",
+    "@react-native-community/netinfo": "^11.1.0",
+    "react-native-screens": "^4.1.0",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-gesture-handler": "^2.14.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
